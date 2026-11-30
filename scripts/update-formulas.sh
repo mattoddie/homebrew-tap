@@ -16,7 +16,7 @@
 set -euo pipefail
 
 OWNER=mattoddie
-ALL_SERVERS=(unifi-mcp proxmox-mcp hive-mcp octopus-mcp crunch-mcp bluelink-mcp emby-mcp)
+ALL_SERVERS=(unifi-mcp proxmox-mcp hive-mcp octopus-mcp crunch-mcp bluelink-mcp emby-mcp starling-mcp)
 PYTHON_SERVERS=(bluelink-mcp)
 PYTHON_FORMULA=python@3.14
 
@@ -30,6 +30,7 @@ desc_for() {
     crunch-mcp) echo "MCP server for Crunch Accounting" ;;
     bluelink-mcp) echo "MCP server for Hyundai Bluelink and Kia Connect" ;;
     emby-mcp) echo "MCP server for Emby media servers" ;;
+    starling-mcp) echo "MCP server for Starling Bank (read-only)" ;;
     *) echo "unknown server: $1" >&2; return 1 ;;
   esac
 }
